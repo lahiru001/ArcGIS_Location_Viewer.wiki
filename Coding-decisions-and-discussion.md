@@ -1,7 +1,8 @@
 I started developing this project with the MVC architecture pattern.
 
 1. The first step was to create a GitHub repository. Then create a Unity project(HDRP) and add it to the GitHub repository.
-2. Set up ArcGIS SDK for unity according to ArcGIS maps guidelines.(https://developers.arcgis.com/unity/get-started/)
+2. Set up ArcGIS SDK for unity according to ArcGIS maps guidelines.(https://developers.arcgis.com/unity/get-started/).
+3. Wireframe created on Figma. https://www.figma.com/file/9xg9Yc0RrSQCprdmXhpVIv/ArcGIS-Map---wireframe?node-id=0-1
 
 ## Making the UI.
    Create a Head bar(a panel) containing a combobox(dropdown menu) with predefined locations and showing altitude, longitude, latitude, and time. Also 
